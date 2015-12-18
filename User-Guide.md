@@ -5,7 +5,7 @@ Here you will learn how you can use the RegInt Plugin for PathVisio to visualize
 * Go to Plugins -> Plugin Manager -> Select the RegInt plugin in the list
 * Click Install
 
-[Video](https://www.youtube.com/watch?v=Yi5Fw3BqNHA)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Yi5Fw3BqNHA/0.jpg)](http://www.youtube.com/watch?v=Yi5Fw3BqNHA)
 
 ---
 
