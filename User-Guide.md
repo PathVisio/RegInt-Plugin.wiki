@@ -22,4 +22,10 @@ It is also possible to choose the system code in the import dialog if it is the 
 * For each interaction file you need to select the source and target identifier columns and specify the system codes for each.
 * After the interaction files are loaded, the dialog will state how many interactions were loaded. Now you can start investigating your pathway of interest.
 
+---
 
+### 3. Show regulatory interactions in side panel
+* The plugin added a side panel called RegInt Plugin.
+* Select a data node of interest in the pathway and check if there are known regulators or targets for the data node.
+* If you load a dataset that contains data for the data nodes in the side panel, the data will also be visualized on the data nodes there.
+* If you click on the _info_ button next to a data node in the side panel, more information about the data node is loaded in the bottom half of the side panel.
