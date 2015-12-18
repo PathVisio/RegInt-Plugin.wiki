@@ -6,6 +6,7 @@ Here you will learn how you can use the RegInt Plugin for PathVisio to visualize
 * Click Install
 
 [Video](http://www.youtube.com/watch?v=Yi5Fw3BqNHA)
+
 ---
 
 ### 2. Loading regulatory interaction files
